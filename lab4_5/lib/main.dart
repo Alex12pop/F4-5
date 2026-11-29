@@ -2,16 +2,16 @@ import 'package:flutter/material.dart';
 
 void main() {
   runApp(
-  MaterialApp(
-    debugShowCheckedModeBanner: false,
-    home: (Scaffold(
-      body: Container(
-        child: Center(
-          child: Text("Hello world!"),
-        ), 
+    MaterialApp(
+      debugShowCheckedModeBanner: false,
+      home: Scaffold(
+        body: Container(
+          decoration: BoxDecoration(),
+          child: Center(
+            child: Text("Hello world!"),
+          ),
+        ),
       ),
-    )), 
-  ), 
-);
+    ),
+  );
 }
-
